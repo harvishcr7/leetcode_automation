@@ -125,3 +125,5 @@ date,number,title,difficulty,status
 2026-11-30T04:44:26,357,Count Numbers with Unique Digits,MEDIUM,Accepted
 2026-11-30T04:44:38,922,Sort Array By Parity II,EASY,Accepted
 2026-12-01T05:34:57,1021,Remove Outermost Parentheses,EASY,Accepted
+2026-12-02T05:35:56,896,Monotonic Array,EASY,Accepted
+2026-12-02T05:36:08,427,Construct Quad Tree,MEDIUM,Accepted
