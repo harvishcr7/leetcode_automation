@@ -130,3 +130,5 @@ date,number,title,difficulty,status
 2026-12-03T05:45:51,172,Factorial Trailing Zeroes,MEDIUM,Accepted
 2026-12-03T05:46:03,812,Largest Triangle Area,EASY,Accepted
 2026-12-04T04:43:46,429,N-ary Tree Level Order Traversal,MEDIUM,Accepted
+2026-12-05T04:29:46,730,Count Different Palindromic Subsequences,HARD,Accepted
+2026-12-05T04:30:00,117,Populating Next Right Pointers in Each Node II,MEDIUM,Accepted
