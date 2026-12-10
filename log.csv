@@ -136,3 +136,5 @@ date,number,title,difficulty,status
 2026-12-07T04:44:07,1022,Sum of Root To Leaf Binary Numbers,EASY,Accepted
 2026-12-08T04:33:40,430,Flatten a Multilevel Doubly Linked List,MEDIUM,Accepted
 2026-12-08T04:33:51,416,Partition Equal Subset Sum,MEDIUM,Accepted
+2026-12-10T05:13:01,1025,Divisor Game,EASY,Accepted
+2026-12-10T05:13:12,1103,Distribute Candies to People,EASY,Accepted
