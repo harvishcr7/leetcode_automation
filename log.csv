@@ -143,3 +143,5 @@ date,number,title,difficulty,status
 2026-12-12T18:41:00,282,Expression Add Operators,HARD,Accepted
 2026-12-12T18:41:13,844,Backspace String Compare,EASY,Accepted
 2026-12-13T18:09:14,435,Non-overlapping Intervals,MEDIUM,Accepted
+2026-12-14T19:48:43,450,Delete Node in a BST,MEDIUM,Accepted
+2026-12-14T19:49:01,287,Find the Duplicate Number,MEDIUM,Accepted
