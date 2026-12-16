@@ -146,3 +146,5 @@ date,number,title,difficulty,status
 2026-12-14T19:48:43,450,Delete Node in a BST,MEDIUM,Accepted
 2026-12-14T19:49:01,287,Find the Duplicate Number,MEDIUM,Accepted
 2026-12-15T23:33:28,1002,Find Common Characters,EASY,Accepted
+2026-12-16T14:41:19,1037,Valid Boomerang,EASY,Accepted
+2026-12-16T14:41:33,1089,Duplicate Zeros,EASY,Accepted
